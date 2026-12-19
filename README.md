@@ -1,6 +1,6 @@
 # Luigi Micco
 
-Software engineer & IT consultant from Benevento, Italy. I build cloud tools for Italian professional firms and lead the GDG Benevento chapter.
+Software engineer & IT consultant from Benevento, Italy. I build cloud tools for Italian professional firms and organize the GDG Benevento chapter as a GDG Organizer.
 
 ## What I build
 
