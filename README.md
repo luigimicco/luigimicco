@@ -30,11 +30,11 @@ Most repositories are Flutter/Dart and Laravel experiments tied to my blog tutor
 
 
 
+[![Le cinque fasi del dolore del developer sostituito dall'AI](https://raw.githubusercontent.com/luigimicco/luigimicco/main/blog-post-list-output/Il_blog_di_Luigi_Micco/Le_cinque_fasi_del_dolore_del_developer_sostituito_dall'AI.svg)](https://luigimicco.blogspot.com/2027/01/le-cinque-fasi-del-dolore-del-developer.html)
 [![asciiPac: Pac-Man nel terminale, in Node.js e senza dipendenze](https://raw.githubusercontent.com/luigimicco/luigimicco/main/blog-post-list-output/Il_blog_di_Luigi_Micco/asciiPac__Pac-Man_nel_terminale__in_Node.js_e_senza_dipendenze.svg)](https://luigimicco.blogspot.com/2026/12/asciipac-pac-man-nel-terminale-in.html)
 [!["Open source" nell'IA: la definizione che manca](https://raw.githubusercontent.com/luigimicco/luigimicco/main/blog-post-list-output/Il_blog_di_Luigi_Micco/_Open_source__nell'IA__la_definizione_che_manca.svg)](https://luigimicco.blogspot.com/2026/12/open-source-nellia-la-definizione-che.html)
 [![OpenCode: una valida alternativa open source per il coding agentico](https://raw.githubusercontent.com/luigimicco/luigimicco/main/blog-post-list-output/Il_blog_di_Luigi_Micco/OpenCode__una_valida_alternativa_open_source_per_il_coding_agentico.svg)](https://luigimicco.blogspot.com/2026/05/opencode-una-valida-alternativa-open.html)
 [![Flutter: un clone di Pong (senza AI)](https://raw.githubusercontent.com/luigimicco/luigimicco/main/blog-post-list-output/Il_blog_di_Luigi_Micco/Flutter__un_clone_di_Pong_(senza_AI).svg)](https://luigimicco.blogspot.com/2025/06/flutter-un-clone-di-pong-senza-ai.html)
-[![Usare Docker per una applicazione Laravel](https://raw.githubusercontent.com/luigimicco/luigimicco/main/blog-post-list-output/Il_blog_di_Luigi_Micco/Usare_Docker_per_una_applicazione_Laravel.svg)](https://luigimicco.blogspot.com/2025/03/usare-docker-per-laravel.html)
 
 
 <!-- blog-post-list:end -->

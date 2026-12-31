@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 610 110" width="600" height="100" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <style>
+      .title {
+        font-size: 1.5em;
+        text-overflow: ellipsis;
+        overflow: hidden;
+        white-space: nowrap;
+      }
+      .description {
+        font-size: 0.75em;
+        text-overflow: ellipsis;
+        overflow: hidden;
+        display: -webkit-box;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+      }
+      .text {
+        text-align: start;
+        padding: 10px;
+        height: calc(100% - 20px);
+        margin-left: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+        color: black;
+      }
+           .date {
+        font-size: 0.5em;
+        opacity: 0.5;
+        text-align: end;
+        position: absolute;
+        bottom: 0;
+        right: 10px;
+        color: black;
+      }
+      
+      .main {
+        fill: white;
+      }
+      .data {
+        opacity: 0.75;
+        text-align: start;
+        position: absolute;
+        bottom: 0;
+        padding-bottom: 5px;
+        left: 10px;
+        color: black;
+        max-width: 400px;
+        overflow: hidden;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+      }
+      .author {
+        opacity: 0.75;
+        font-size: 0.5em;
+      }
+      .category {
+        background-color: rgba(0, 0, 0, 0.25);
+        border-radius: 0.25em;
+        padding: 0.125em 0.25em;
+        font-size: 0.75em;
+        color: rgba(0, 0, 0, 0.8);
+      }
+    </style>
+  </defs>
+  <g class="main">
+    <rect class="content" width="600" height="100" stroke="rgba(0, 0, 0, 0.5)" x="5" y="5" rx="10" />
+    <foreignObject width="600" height="100" x="5" y="5">
+      <div xmlns="http://www.w3.org/1999/xhtml" style="border-radius: 5px; overflow: hidden; height: 100%;">
+        <div class="text">
+          <div class="title">Le&#0032;cinque&#0032;fasi&#0032;del&#0032;dolore&#0032;del&#0032;developer&#0032;sostituito&#0032;dall&#0039;AI</div>
+          <div class="description">Ogni&#0032;tanto&#0032;qualcuno&#0032;annuncia&#0032;che&#0032;l&#0039;intelligenza&#0032;artificiale&#0032;sta&#0032;per&#0032;sostituire&#0032;i&#0032;developer&#0046;&#0032;Di&#0032;solito&#0032;lo&#0032;annuncia&#0032;chi&#0032;non&#0032;ha&#0032;mai&#0032;dovuto&#0032;correggere&#0032;un&#0032;bug&#0032;in&#0032;produzione&#0032;alle&#0032;sei&#0032;di&#0032;sera&#0044;&#0032;con&#0032;il&#0032;cliente&#0032;al&#0032;telefono&#0032;e&#0032;un&#0032;log&#0032;che&#0032;dice&#0032;tutto&#0032;tranne&#0032;la&#0032;cosa&#0032;utile&#0046;&#0010;Per&#0242;&#0032;una&#0032;cosa&#0032;&#0232;&#0032;vera&#0058;&#0032;il&#0032;lavoro&#0032;sta&#0032;cambiando&#0044;&#0032;e&#0032;il&#0032;cambiamento&#0032;ha&#0032;le&#0032;sue&#0032;fasi&#0046;&#0032;Le&#0032;stesse&#0032;del&#0032;dolore&#0044;&#0032;pi&#0249;&#0032;o&#0032;meno&#0046;&#0032;Le&#0032;ho&#0032;viste&#0032;in&#0032;giro&#0044;&#0032;e&#0032;qualche&#0032;volta&#0032;anche&#0032;allo&#0032;specchio&#0046;&#0010;1&#0046;&#0032;Negazione&#0010;&#0034;L&#0039;AI&#0032;scrive&#0032;solo&#0032;codice&#0032;banale&#0046;&#0034;&#0010;Detto&#0032;mentre&#0032;l&#0039;AI&#0032;genera&#0032;in&#0032;quaranta&#0032;secondi&#0032;la&#0032;funzione&#0032;che&#0032;stavi&#0032;rimandando&#0032;da&#0032;tre&#0032;giorni&#0046;&#0032;Funzione&#0032;banale&#0044;&#0032;certo&#0046;&#0032;Talmente&#0032;banale&#0032;che&#0032;nessuno&#0032;nel&#0032;team&#0032;aveva&#0032;voglia&#0032;di&#0032;scriverla&#0044;&#0032;testarla&#0032;e&#0032;documentarla&#0046;&#0010;La&#0032;negazione&#0032;ha&#0032;una&#0032;variante&#0032;nobile&#0058;&#0032;&#0034;io&#0032;faccio&#0032;cose&#0032;complesse&#0044;&#0032;lei&#0032;fa&#0032;i&#0032;compitini&#0034;&#0046;&#0032;Poi&#0032;scopri&#0032;che&#0032;i&#0032;compitini&#0032;erano&#0032;met&#0224;&#0032;della&#0032;tua&#0032;settimana&#0044;&#0032;e&#0032;che&#0032;l&#0039;altra&#0032;met&#0224;&#0032;era&#0032;riunioni&#0046;&#0010;2&#0046;&#0032;Rabbia&#0010;&#0034;Ha&#0032;usato&#0032;una&#0032;libreria&#0032;deprecata&#0044;&#0032;non&#0032;capisce&#0032;niente&#0046;&#0034;&#0010;Poi&#0032;controlli&#0032;meglio&#0058;&#0032;la&#0032;libreria&#0032;deprecata&#0032;la&#0032;usavi&#0032;anche&#0032;tu&#0044;&#0032;dal&#0032;2019&#0044;&#0032;e&#0032;nessuno&#0032;aveva&#0032;mai&#0032;avuto&#0032;il&#0032;coraggio&#0032;di&#0032;dirtelo&#0032;in&#0032;code&#0032;review&#0046;&#0032;L&#0039;AI&#0032;non&#0032;ha&#0032;inventato&#0032;il&#0032;problema&#0046;&#0032;Ha&#0032;solo&#0032;letto&#0032;il&#0032;tuo&#0032;codice&#0032;e&#0032;lo&#0032;ha&#0032;preso&#0032;sul&#0032;serio&#0046;&#0010;La&#0032;rabbia&#0032;vera&#0032;arriva&#0032;quando&#0032;il&#0032;codice&#0032;generato&#0032;funziona&#0032;al&#0032;primo&#0032;colpo&#0046;&#0032;Non&#0032;&#0232;&#0032;invidia&#0044;&#0032;&#0232;&#0032;principio&#0058;&#0032;se&#0032;funziona&#0032;subito&#0044;&#0032;deve&#0032;esserci&#0032;qualcosa&#0032;di&#0032;sbagliato&#0046;&#0032;Lo&#0032;cerchi&#0032;per&#0032;un&#0039;ora&#0046;&#0032;Non&#0032;c&#0039;&#0232;&#0046;&#0032;Quell&#0039;ora&#0032;nessuno&#0032;te&#0032;la&#0032;restituisce&#0046;&#0010;3&#0046;&#0032;Contrattazione&#0010;&#0034;Va&#0032;bene&#0044;&#0032;per&#0242;&#0032;io&#0032;faccio&#0032;architettura&#0044;&#0032;lei&#0032;scrive&#0032;il&#0032;codice&#0046;&#0034;&#0010;&#0200;&#0032;il&#0032;momento&#0032;in&#0032;cui&#0032;ti&#0032;promuovi&#0032;da&#0032;solo&#0032;a&#0032;senior&#0032;architect&#0032;e&#0032;l&#0039;AI&#0032;diventa&#0032;il&#0032;junior&#0032;ideale&#0058;&#0032;non&#0032;chiede&#0032;ferie&#0044;&#0032;non&#0032;si&#0032;ammala&#0044;&#0032;non&#0032;risponde&#0032;male&#0032;in&#0032;code&#0032;review&#0032;e&#0032;non&#0032;dice&#0032;mai&#0032;&#0034;sul&#0032;mio&#0032;computer&#0032;funzionava&#0034;&#0046;&#0010;La&#0032;contrattazione&#0032;ha&#0032;anche&#0032;la&#0032;versione&#0032;opposta&#0058;&#0032;&#0034;io&#0032;scrivo&#0032;il&#0032;codice&#0044;&#0032;lei&#0032;fa&#0032;la&#0032;documentazione&#0034;&#0046;&#0032;Dura&#0032;finch&#0233;&#0032;non&#0032;rileggi&#0032;la&#0032;documentazione&#0032;che&#0032;scrivevi&#0032;tu&#0044;&#0032;quella&#0032;con&#0032;scritto&#0032;&#0034;da&#0032;completare&#0034;&#0032;dal&#0032;2021&#0046;&#0010;4&#0046;&#0032;Depressione&#0010;Apri&#0032;un&#0032;progetto&#0032;di&#0032;dieci&#0032;anni&#0032;fa&#0044;&#0032;leggi&#0032;il&#0032;tuo&#0032;codice&#0032;e&#0032;capisci&#0032;che&#0032;l&#0039;AI&#0032;non&#0032;&#0232;&#0032;il&#0032;problema&#0032;pi&#0249;&#0032;grande&#0032;della&#0032;tua&#0032;carriera&#0046;&#0010;Il&#0032;problema&#0032;pi&#0249;&#0032;grande&#0032;si&#0032;chiama&#0032;&#0034;questo&#0032;lo&#0032;sistemo&#0032;dopo&#0034;&#0046;&#0032;Dopo&#0032;non&#0032;&#0232;&#0032;mai&#0032;arrivato&#0044;&#0032;ma&#0032;il&#0032;codice&#0032;s&#0236;&#0058;&#0032;&#0232;&#0032;in&#0032;produzione&#0044;&#0032;ci&#0032;passano&#0032;i&#0032;dati&#0032;veri&#0044;&#0032;e&#0032;ogni&#0032;tanto&#0032;qualcuno&#0032;ti&#0032;chiede&#0032;perch&#0233;&#0032;quella&#0032;funzione&#0032;si&#0032;chiama&#0032;funzione2&#0095;definitiva&#0095;ultima&#0046;&#0010;In&#0032;questa&#0032;fase&#0032;il&#0032;developer&#0032;guarda&#0032;l&#0039;AI&#0032;con&#0032;rispetto&#0032;nuovo&#0058;&#0032;non&#0032;perch&#0233;&#0032;sia&#0032;brava&#0044;&#0032;ma&#0032;perch&#0233;&#0032;non&#0032;ha&#0032;mai&#0032;scritto&#0032;funzione2&#0095;definitiva&#0095;ultima&#0032;in&#0032;vita&#0032;sua&#0046;&#0032;Al&#0032;massimo&#0032;l&#0039;ha&#0032;copiata&#0032;da&#0032;noi&#0044;&#0032;che&#0032;&#0232;&#0032;peggio&#0032;e&#0032;insieme&#0032;consolante&#0046;&#0010;5&#0046;&#0032;Accettazione&#0010;L&#0039;AI&#0032;scrive&#0044;&#0032;tu&#0032;decidi&#0032;cosa&#0032;scrivere&#0046;&#0032;Verifichi&#0044;&#0032;correggi&#0044;&#0032;tagli&#0032;quello&#0032;che&#0032;non&#0032;serve&#0032;e&#0032;ti&#0032;prendi&#0032;la&#0032;responsabilit&#0224;&#0032;quando&#0032;qualcosa&#0032;si&#0032;rompe&#0046;&#0010;In&#0032;pratica&#0058;&#0032;lei&#0032;fa&#0032;la&#0032;fatica&#0044;&#0032;tu&#0032;fai&#0032;il&#0032;capo&#0046;&#0032;Che&#0032;poi&#0032;&#0232;&#0032;quello&#0032;che&#0032;hai&#0032;sempre&#0032;voluto&#0044;&#0032;solo&#0032;che&#0032;ora&#0032;il&#0032;team&#0032;&#0232;&#0032;una&#0032;finestra&#0032;di&#0032;chat&#0032;e&#0032;il&#0032;capo&#0032;sei&#0032;tu&#0032;anche&#0032;quando&#0032;non&#0032;vorresti&#0046;&#0010;L&#0039;accettazione&#0032;non&#0032;&#0232;&#0032;arrendersi&#0046;&#0032;&#0200;&#0032;scoprire&#0032;che&#0032;la&#0032;parte&#0032;del&#0032;lavoro&#0032;che&#0032;ti&#0032;piaceva&#0032;meno&#0044;&#0032;il&#0032;codice&#0032;ripetitivo&#0044;&#0032;era&#0032;anche&#0032;quella&#0032;che&#0032;ti&#0032;faceva&#0032;sentire&#0032;indispensabile&#0046;&#0032;E&#0032;che&#0032;indispensabile&#0044;&#0032;in&#0032;fondo&#0044;&#0032;non&#0032;&#0232;&#0032;mai&#0032;stato&#0032;scrivere&#0032;righe&#0058;&#0032;&#0232;&#0032;capire&#0032;quali&#0032;righe&#0032;servono&#0044;&#0032;e&#0032;quali&#0032;&#0232;&#0032;meglio&#0032;non&#0032;scrivere&#0032;affatto&#0046;&#0010;Il&#0032;developer&#0032;non&#0032;sta&#0032;morendo&#0010;Sta&#0032;cambiando&#0032;mestiere&#0044;&#0032;come&#0032;lo&#0032;ha&#0032;cambiato&#0032;quando&#0032;sono&#0032;arrivati&#0032;i&#0032;framework&#0044;&#0032;i&#0032;gestori&#0032;di&#0032;pacchetti&#0032;e&#0032;Stack&#0032;Overflow&#0046;&#0032;Ogni&#0032;volta&#0032;qualcuno&#0032;ha&#0032;annunciato&#0032;la&#0032;fine&#0044;&#0032;e&#0032;ogni&#0032;volta&#0032;il&#0032;lavoro&#0032;si&#0032;&#0232;&#0032;spostato&#0032;un&#0032;po&#0039;&#0032;pi&#0249;&#0032;in&#0032;alto&#0058;&#0032;meno&#0032;fatica&#0044;&#0032;pi&#0249;&#0032;decisioni&#0046;&#0010;La&#0032;differenza&#0044;&#0032;stavolta&#0044;&#0032;&#0232;&#0032;che&#0032;la&#0032;macchina&#0032;risponde&#0032;in&#0032;italiano&#0044;&#0032;con&#0032;le&#0032;virgole&#0032;al&#0032;posto&#0032;giusto&#0044;&#0032;e&#0032;sembra&#0032;sicura&#0032;anche&#0032;quando&#0032;sbaglia&#0046;&#0032;Un&#0032;po&#0039;&#0032;come&#0032;noi&#0032;nelle&#0032;riunioni&#0044;&#0032;a&#0032;pensarci&#0032;bene&#0046;&#0010;Se&#0032;volete&#0032;la&#0032;versione&#0032;seria&#0032;di&#0032;questo&#0032;discorso&#0044;&#0032;ne&#0032;ho&#0032;parlato&#0032;a&#0032;proposito&#0032;di&#0032;cosa&#0032;vuol&#0032;dire&#0032;open&#0032;source&#0032;nell&#0039;IA&#0032;e&#0032;di&#0032;strumenti&#0032;di&#0032;coding&#0032;agentico&#0046;&#0032;Questa&#0032;era&#0032;la&#0032;versione&#0032;da&#0032;pausa&#0032;caff&#0232;&#0046;&#0032;Il&#0032;dolore&#0044;&#0032;comunque&#0044;&#0032;&#0232;&#0032;passato&#0046;&#0032;Restano&#0032;le&#0032;code&#0032;review&#0046;</div>
+          <div class="date">12&#0047;31&#0047;26</div>
+          <div class="data">
+            <span class="author"></span> 
+          </div>
+        </div>
+      </div>
+    </foreignObject>
+  </g>
+</svg>
